@@ -2,7 +2,7 @@ FROM swift:5.9-jammy AS build
 
 WORKDIR /build
 
-# Copia primeiro o manifesto para aproveitar cache
+# Copia primeiro o manifesto para aproveitar cache de dependências
 COPY Package.swift ./
 
 # Baixa e resolve dependências
